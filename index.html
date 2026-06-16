@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Ahorro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="contenedor">
+
+        <h1>Calculadora de Ahorro</h1>
+
+        <p>Introduce cuánto puedes ahorrar al mes:</p>
+        <input type="number" id="ahorroMensual" placeholder="Ejemplo: 1400">
+
+        <p>Rentabilidad anual (%):</p>
+        <input type="number" id="interesAnual" value="7">
+
+        <br><br>
+
+        <button onclick="calcularAhorro()">Calcular</button>
+
+        <h2 id="resultado"></h2>
+        <canvas id="graficoAhorro"></canvas>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
