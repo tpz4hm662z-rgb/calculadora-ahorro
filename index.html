@@ -12,8 +12,19 @@
 
         <h1>Calculadora de Ahorro</h1>
 
+        <p class="descripcion">
+            Calcula el crecimiento de tus ahorros mediante interés compuesto y visualiza tu evolución financiera a largo plazo.
+        </p>
+
         <p>Introduce cuánto puedes ahorrar al mes:</p>
         <input type="number" id="ahorroMensual" placeholder="Ejemplo: 1400">
+
+        <p>Moneda:</p>
+        <select id="moneda">
+            <option value="EUR">Euro (€)</option>
+            <option value="USD">Dólar ($)</option>
+            <option value="GBP">Libra (£)</option>
+        </select>
 
         <p>Rentabilidad anual (%):</p>
         <input type="number" id="interesAnual" value="7">
@@ -21,11 +32,24 @@
         <br><br>
 
         <button onclick="calcularAhorro()">Calcular</button>
+        <button onclick="reiniciarCalculadora()">Reiniciar</button>
 
         <h2 id="resultado"></h2>
+
         <canvas id="graficoAhorro"></canvas>
+
+        <button id="btnPDF" style="display:none;">
+            📄 Descargar PDF
+        </button>
+
     </div>
+
+    <footer>
+        <p>Calculadora de Ahorro v1.0 | Creada para planificar objetivos financieros a largo plazo.</p>
+    </footer>
+
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
     <script src="script.js"></script>
 
 </body>
